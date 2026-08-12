@@ -1,0 +1,722 @@
+{
+  "AAPL": {
+    "market_data": {
+      "symbol": "AAPL",
+      "price": 210.14,
+      "market_cap": 3156744077312,
+      "timestamp": "2025-04-29T09:39:05.700533"
+    },
+    "news": [
+      {
+        "title": "Apple (AAPL) Stock Under Scrutiny as Earnings Date Nears: Analyst Insights",
+        "summary": "Apple (AAPL) will announce its fiscal second-quarter earnings after the market closes on Thursday. Investors are eager to learn how changing trade policies.",
+        "source": "",
+        "publication_date": "1 hour ago",
+        "url": "https://paginasiete.bo/apple-aapl-stock-under-scrutiny-as-earnings-date-nears-analyst-insights/&ved=2ahUKEwjV6ayErPyMAxWWQVUIHdmSGc0QxfQBegQIBBAC&usg=AOvVaw0YZOoa-Of1StIW3M3h2qMd"
+      },
+      {
+        "title": "Apple (AAPL): How Will Stock Perform After Q2 Earnings Report?",
+        "summary": "In what is a major week for the company, all eyes are on how Apple (AAPL) stock will perform after its upcoming Q2 earnings report.",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://watcher.guru/news/apple-aapl-how-will-stock-perform-after-q2-earnings-report&ved=2ahUKEwjV6ayErPyMAxWWQVUIHdmSGc0QxfQBegQIChAC&usg=AOvVaw174MCwEEMxWFZJXxNn_WNk"
+      },
+      {
+        "title": "Is Apple Inc. (AAPL) the Best Stock to Buy According to Billionaire Warren Buffett?",
+        "summary": "We recently published a list of 10 Best Stocks to Buy According to Billionaire Warren Buffett. In this article, we are going to take a look at where Apple...",
+        "source": "",
+        "publication_date": "6 hours ago",
+        "url": "https://finance.yahoo.com/news/apple-inc-aapl-best-stock-222014312.html&ved=2ahUKEwjV6ayErPyMAxWWQVUIHdmSGc0QxfQBegQICBAC&usg=AOvVaw0GP50vYwk0R1l2Iw0-97f0"
+      },
+      {
+        "title": "Apple & Amazon upcoming earnings, end of Trump\u2019s first 100 days approaches",
+        "summary": "Market Domination hosts Julie Hyman and Josh Lipton break down the market action and top stories on April 28, 2025. Maxim Group managing director and senior...",
+        "source": "",
+        "publication_date": "6 hours ago",
+        "url": "https://www.youtube.com/watch%3Fv%3DyzHXXb5Zq6w&ved=2ahUKEwjV6ayErPyMAxWWQVUIHdmSGc0QxfQBegQIARAC&usg=AOvVaw3g_CabA6-m0m7qrDbUrVhc"
+      },
+      {
+        "title": "IBM to invest $150 billion in America over next five years to aid quantum push",
+        "summary": "Joining the likes of Apple and Nvidia, IBM will invest $150 billion in the U.S.",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://macdailynews.com/2025/04/28/ibm-to-invest-150-billion-in-america-over-next-five-years-to-aid-quantum-push/&ved=2ahUKEwjV6ayErPyMAxWWQVUIHdmSGc0QxfQBegQIBxAC&usg=AOvVaw0mBkh3WNeLrzQ68Wc8dKtm"
+      }
+    ]
+  },
+  "GOOG": {
+    "market_data": {
+      "symbol": "GOOG",
+      "price": 162.42,
+      "market_cap": 1936614883328,
+      "timestamp": "2025-04-29T09:39:24.506138"
+    },
+    "news": [
+      {
+        "title": "Google Parent Alphabet Launches Major Bond Sale",
+        "summary": "Alphabet Inc., the parent company of Google, announced Monday it is selling a large batch of high-grade corporate bonds, seizing on favorable market...",
+        "source": "",
+        "publication_date": "1 hour ago",
+        "url": "https://www.fingerlakes1.com/2025/04/28/google-alphabet-corporate-bond-sale-2025/&ved=2ahUKEwjDnZ-NrPyMAxXjDxAIHTiNDg4QxfQBegQIAxAC&usg=AOvVaw2DDxXXbw7s48hx9BIXTMqD"
+      },
+      {
+        "title": "Google sends a harsh message to employees after layoffs",
+        "summary": "Google (GOOGL) , which its CEO Sundar Pichai heads, recently made significant workplace changes that resulted in bad news for some employees.",
+        "source": "",
+        "publication_date": "6 hours ago",
+        "url": "https://www.thestreet.com/employment/google-sends-a-harsh-message-to-employees-after-layoffs&ved=2ahUKEwjDnZ-NrPyMAxXjDxAIHTiNDg4QxfQBegQIChAC&usg=AOvVaw1TpooeGqshOHPS4hxcY_GH"
+      },
+      {
+        "title": "Alphabet (GOOG) Faces AI Headwinds \u2013 Is GOOG a Long-Term Bargain?",
+        "summary": "We recently published a list of 10 AI Stocks Investors Are Monitoring After Tariff Shock. In this article, we are going to take a look at where Alphabet...",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://finance.yahoo.com/news/alphabet-goog-faces-ai-headwinds-212354726.html&ved=2ahUKEwjDnZ-NrPyMAxXjDxAIHTiNDg4QxfQBegQIBBAC&usg=AOvVaw3szMTS380_GcuZctwcPnsm"
+      },
+      {
+        "title": "Big Tech Earnings Poised to Shine as AI Budgets Soar Amid Tariff Fears",
+        "summary": "Despite beating analyst expectations on both revenue and earnings, Alphabet's first-quarter filing revealed warning signs for its core search business.",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://www.nasdaq.com/articles/big-tech-earnings-poised-shine-ai-budgets-soar-amid-tariff-fears&ved=2ahUKEwjDnZ-NrPyMAxXjDxAIHTiNDg4QxfQBegQIBRAC&usg=AOvVaw2fVxmzVLD7pDJTfw_obWV6"
+      },
+      {
+        "title": "Google Parent Alphabet to Sell High-Grade Corporate Bonds",
+        "summary": "Companies including Alphabet Inc. sold more than $18 billion of high-grade bonds on Monday, the most in one day since March, the latest sign that debt...",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://www.bloomberg.com/news/articles/2025-04-28/google-parent-alphabet-to-sell-high-grade-corporate-bonds&ved=2ahUKEwjDnZ-NrPyMAxXjDxAIHTiNDg4QxfQBegQIAhAC&usg=AOvVaw0PpaPF0x7jj65z9RY7MjXb"
+      }
+    ]
+  },
+  "MSFT": {
+    "market_data": {
+      "symbol": "MSFT",
+      "price": 391.16,
+      "market_cap": 2907875573760,
+      "timestamp": "2025-04-29T09:39:27.628982"
+    },
+    "news": [
+      {
+        "title": "Digital team members will be common in Australian workplaces within five years: Microsoft Report",
+        "summary": "Sydney, Australia, 29 April 2025 \u2013 This year marks the birth of the \u201cFrontier Firm\u201d, where teams of humans and AI agents work together and the role of human...",
+        "source": "",
+        "publication_date": "1 hour ago",
+        "url": "https://news.microsoft.com/source/asia/features/digital-team-members-will-be-common-in-australian-workplaces-within-five-years-microsoft-report/&ved=2ahUKEwjwm96OrPyMAxW4AxAIHX7cA1AQxfQBegQIBRAC&usg=AOvVaw0mvtOyIVvcxLxxb229YC7D"
+      },
+      {
+        "title": "Microsoft Earnings Preview: Will Q3 Results Boost the Stock?",
+        "summary": "Microsoft (NASDAQ:MSFT) is scheduled to release its earnings report on Wednesday, April 30, 2025. Ahead of this announcement, a review of the company's...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.nasdaq.com/articles/microsoft-earnings-preview-will-q3-results-boost-stock&ved=2ahUKEwjwm96OrPyMAxW4AxAIHX7cA1AQxfQBegQIChAC&usg=AOvVaw0sFLEQIeR9KnB_TgX70Qyc"
+      },
+      {
+        "title": "Microsoft says Asia's climb up the value chain\u2014from 'made in' to 'created in'\u2014will make it a hub for AI adoption",
+        "summary": "Asia-Pacific businesses are frantically trying to explore how to best use AI to improve productivity, according to new survey data from Microsoft, which the...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://fortune.com/asia/2025/04/28/microsoft-asia-president-ai-agents-work-trend/&ved=2ahUKEwjwm96OrPyMAxW4AxAIHX7cA1AQxfQBegQIAxAC&usg=AOvVaw2Oc_j4hXQNztzkUSngZyL2"
+      },
+      {
+        "title": "Anthony Scaramucci Once Purchased $1,200 Worth Of Microsoft Stock For His Son In 1992 And Then Forgot About It \u2014 Three Decades Later, It Quietly Turned Into A Small Fortune That He Didn't Know He Owned",
+        "summary": "Anthony Scaramucci revealed he unknowingly turned a $1200 Microsoft investment for his son in 1992 into nearly $300000, highlighting the power of long-term...",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.benzinga.com/25/04/45057119/anthony-scaramucci-bought-1200-worth-of-microsoft-stock-for-his-son-in-1992-and-then-forgot-about-it-three-decades-later-it-quietly-turned-into-almost-200000-didnt-know-i-owned-it&ved=2ahUKEwjwm96OrPyMAxW4AxAIHX7cA1AQxfQBegQIAhAC&usg=AOvVaw26sK43M7BrQsVdZGzu5dvf"
+      },
+      {
+        "title": "Microsoft Cloud Services Set for Major Growth as Australian IT Spending Expected to Accelerate in 2025",
+        "summary": "New ISG report reveals Australian enterprises increasing cloud, AI, and security investments. Microsoft ecosystem positioned for strong growth.",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.stocktitan.net/news/III/australian-it-spending-set-to-boost-microsoft-7wyf6lmw6sby.html&ved=2ahUKEwjwm96OrPyMAxW4AxAIHX7cA1AQxfQBegQICRAC&usg=AOvVaw2-XJujOTGMZaZ-DrZgYVOZ"
+      }
+    ]
+  },
+  "TSLA": {
+    "market_data": {
+      "symbol": "TSLA",
+      "price": 285.88,
+      "market_cap": 920808062976,
+      "timestamp": "2025-04-29T09:39:30.370895"
+    },
+    "news": [
+      {
+        "title": "Tesla says Semi to enter production by end-2025",
+        "summary": "Investing.com-- Tesla (NASDAQ:TSLA) said on Monday evening that it will begin producing its long awaited Semi trucks by the end of 2025 at its Nevada...",
+        "source": "",
+        "publication_date": "4 hours ago",
+        "url": "https://www.investing.com/news/stock-market-news/tesla-says-semi-to-enter-production-by-end2025-4008586&ved=2ahUKEwjPuoSQrPyMAxV_ERAIHfhGBsYQxfQBegQIAxAC&usg=AOvVaw0KGDAkO5-a_weGvxZkTyX8"
+      },
+      {
+        "title": "Tesla's Semi factory in Nevada to have first trucks in production by end of 2025",
+        "summary": "Tesla , in an update on Semi, said that the first units of the electric trucks will be on the production line by the end of 2025 at its Nevada gigafactory...",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://www.reuters.com/business/autos-transportation/teslas-semi-factory-nevada-have-first-trucks-production-by-end-2025-2025-04-28/&ved=2ahUKEwjPuoSQrPyMAxV_ERAIHfhGBsYQxfQBegQIChAC&usg=AOvVaw2IEyvzVNKqtcitCihBft69"
+      },
+      {
+        "title": "Elon Musk gets more bad news as rival launches the anti-Tesla",
+        "summary": "Another titan of industry is gunning hard for Musk's market share.",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://www.thestreet.com/technology/elon-musk-gets-more-bad-news-as-rival-launches-the-anti-tesla&ved=2ahUKEwjPuoSQrPyMAxV_ERAIHfhGBsYQxfQBegQIBxAC&usg=AOvVaw1KUmlJiTq0afCQZiASQRy-"
+      },
+      {
+        "title": "Tesla Stock Barely Eked Out a Gain. Why the $300 Level Is Back in Play.",
+        "summary": "Tesla stock rose 18% this past week. That was the best week for shares since the presidential election.",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://www.barrons.com/articles/tesla-stock-price-today-533d6f9a&ved=2ahUKEwjPuoSQrPyMAxV_ERAIHfhGBsYQxfQBegQICBAC&usg=AOvVaw14bCzZa7cNxojTng8_gXUo"
+      },
+      {
+        "title": "Is Tesla Stock A Buy Or A Sell With Elon Musk Stepping Back From The Trump White House?",
+        "summary": "Tesla stock is down this year but investors appear to be regaining confidence following Elon Musk's Q1 earnings call performance.",
+        "source": "",
+        "publication_date": "8 hours ago",
+        "url": "https://www.investors.com/news/tesla-stock-buy-or-sell-elon-musk-donald-trump-robotaxi-june-launch/&ved=2ahUKEwjPuoSQrPyMAxV_ERAIHfhGBsYQxfQBegQIBBAC&usg=AOvVaw345LqCq5ERsef-UZ55iyxb"
+      }
+    ]
+  },
+  "AMZN": {
+    "market_data": {
+      "symbol": "AMZN",
+      "price": 187.7,
+      "market_cap": 1991947452416,
+      "timestamp": "2025-04-29T09:39:41.121338"
+    },
+    "news": [
+      {
+        "title": "Amazon launches first Kuiper internet satellites, taking on Starlink",
+        "summary": "Amazon launched the first batch of its Kuiper internet satellites into space after an earlier attempt was scrubbed due to inclement weather.",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.communicationstoday.co.in/amazon-launches-first-kuiper-internet-satellites-taking-on-starlink/&ved=2ahUKEwjY7pSVrPyMAxXZQFUIHY9xBrkQxfQBegQIBBAC&usg=AOvVaw0H43wYXpcJB8odgRI23yla"
+      },
+      {
+        "title": "Amazon launches first Kuiper internet satellites, taking on Starlink",
+        "summary": "The first 27 satellites for Amazon's Kuiper broadband internet constellation were launched into space from Florida on Monday, kicking off the long-delayed...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.reuters.com/business/media-telecom/amazon-launches-first-kuiper-internet-satellites-taking-starlink-2025-04-28/&ved=2ahUKEwjY7pSVrPyMAxXZQFUIHY9xBrkQxfQBegQIChAC&usg=AOvVaw03drELpKRpqAL-lQ0_yeku"
+      },
+      {
+        "title": "If You Invested $10K In Amazon Stock 10 Years Ago, How Much Would You Have Now?",
+        "summary": "Amazon.com. AMZN-0.71%. is a multinational technology company, engaged in e-commerce, cloud computing, online advertising, digital streaming, and artificial...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.benzinga.com/25/04/45057481/if-you-invested-10k-in-amazon-stock-10-years-ago-how-much-would-you-have-now&ved=2ahUKEwjY7pSVrPyMAxXZQFUIHY9xBrkQxfQBegQIARAC&usg=AOvVaw0Re8LnpXoDFqrpNMWDrO5e"
+      },
+      {
+        "title": "Amazon Launches First 27 Project Kuiper Internet Satellites",
+        "summary": "The spacecraft are the online giant's entry into beaming wireless service from space, but the company has much to do before it can compete with SpaceX's...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.nytimes.com/2025/04/28/science/amazon-kuiper-launch-ula.html&ved=2ahUKEwjY7pSVrPyMAxXZQFUIHY9xBrkQxfQBegQICBAC&usg=AOvVaw0-Y7p0Fwp0t1BCVwk1dDE_"
+      },
+      {
+        "title": "Amazon launches Kuiper internet satellites, rivaling Musk\u2019s Starlink",
+        "summary": "Investing.com-- Amazon (NASDAQ:AMZN) successfully launched its first 27 operational satellites for Project Kuiper on Monday, marking its entry into the...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://au.investing.com/news/stock-market-news/amazon-launches-kuiper-internet-satellites-rivaling-musks-starlink-3806971&ved=2ahUKEwjY7pSVrPyMAxXZQFUIHY9xBrkQxfQBegQIAhAC&usg=AOvVaw36ptSh0QjTnAtjAPYJLU_I"
+      }
+    ]
+  },
+  "META": {
+    "market_data": {
+      "symbol": "META",
+      "price": 549.74,
+      "market_cap": 1351986577408,
+      "timestamp": "2025-04-29T09:39:49.744095"
+    },
+    "news": [
+      {
+        "title": "How Will Meta Platforms Stock React To Its Upcoming Earnings?",
+        "summary": "Meta Platforms (NASDAQ:META) is scheduled to release its earnings report on Wednesday, April 30, 2025. Historically, the stock's reaction to earnings has...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.nasdaq.com/articles/how-will-meta-platforms-stock-react-its-upcoming-earnings&ved=2ahUKEwjcmKOZrPyMAxWzIhAIHe1BMNAQxfQBegQICBAC&usg=AOvVaw0yYoNa_noLOU20Bq4Ef1Lh"
+      },
+      {
+        "title": "Facebook is still having a tough time earning a quid in Australia",
+        "summary": "Facebook's Australian arm saw revenue grow by $110 million to $1.46 billion in 2024, but its greedy parent company gobbled up all of that additional revenue...",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.startupdaily.net/topic/business/facebook-is-still-having-a-tough-time-earning-a-quid-in-australia/&ved=2ahUKEwjcmKOZrPyMAxWzIhAIHe1BMNAQxfQBegQIChAC&usg=AOvVaw3iUgnE0P-Lcwu9k7CNm0by"
+      },
+      {
+        "title": "Time to Buy Microsoft or Meta Stock as Earnings Approach?",
+        "summary": "Meta Platforms META and Microsoft MSFT will kick off a much-anticipated week of quarterly results from big tech firms with their reports rolling out...",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.msn.com/en-us/money/topstocks/time-to-buy-microsoft-or-meta-stock-as-earnings-approach/ar-AA1DNuWu%3Focid%3Dfinance-verthp-feeds&ved=2ahUKEwjcmKOZrPyMAxWzIhAIHe1BMNAQxfQBegQIBRAC&usg=AOvVaw1tWjzetlBunnksw6AshZBa"
+      },
+      {
+        "title": "Time to Buy Microsoft or Meta Stock as Earnings Approach?",
+        "summary": "Meta Platforms (META) and Microsoft (MSFT) will kick off a much-anticipated week of quarterly results from big tech firms with their reports rolling out...",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.zacks.com/stock/news/2457386/time-to-buy-microsoft-or-meta-stock-as-earnings-approach%3Fcid%3DCS-ZC-FT-stocks_in_the_news-2457386&ved=2ahUKEwjcmKOZrPyMAxWzIhAIHe1BMNAQxfQBegQIARAC&usg=AOvVaw0EMSNd3UIRTQduFmMrA490"
+      },
+      {
+        "title": "Fund manager owns just one Mag 7 stock after dumping Meta stake: \u2018You have to pick the stock you really believe in\u2019",
+        "summary": "The Blue Whale growth fund has returned more than 130% since its launch in 2017.",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://www.cnbc.com/2025/04/29/trump-tariffs-fund-manager-meta-nintendo-nvidia-tech-stocks-mag-7.html&ved=2ahUKEwjcmKOZrPyMAxWzIhAIHe1BMNAQxfQBegQIAhAC&usg=AOvVaw1Q5MBRGDCPlWyog4f1Ff0B"
+      }
+    ]
+  },
+  "NFLX": {
+    "market_data": {
+      "symbol": "NFLX",
+      "price": 1110.38,
+      "market_cap": 472545525760,
+      "timestamp": "2025-04-29T09:39:52.607891"
+    },
+    "news": [
+      {
+        "title": "Netflix Recession-Proof? Stock Value & Streaming Service Discussion",
+        "summary": "President Trump answered a cold call from Staff Writer at The Atlantic Michael Scherer on a personal phone and Trump told him that he runs the country and...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.msn.com/en-us/money/smallbusiness/netflix-recession-proof-stock-value-streaming-service-discussion/vi-AA1DNIlo%3Focid%3Dfinance-verthp-feeds&ved=2ahUKEwi-8cabrPyMAxUHKhAIHfNVDvcQxfQBegQIBhAC&usg=AOvVaw38Ggjcy0k91gQvcySswZac"
+      },
+      {
+        "title": "Netflix Star Ramit Sethi Shares Simple Path to Millionaire Status in Your Twenties",
+        "summary": "Becoming a millionaire before hitting 30 might seem like an impossible dream for many, but according to Ramit Sethi, it's more achievable than most people...",
+        "source": "",
+        "publication_date": "4 hours ago",
+        "url": "https://www.nasdaq.com/articles/netflix-star-ramit-sethi-shares-simple-path-millionaire-status-your-twenties&ved=2ahUKEwi-8cabrPyMAxUHKhAIHfNVDvcQxfQBegQIChAC&usg=AOvVaw2HmVTAsDRnFmrX4cwca47v"
+      },
+      {
+        "title": "Analyst Explains Why Netflix (NFLX) is a Defensive Play to Buy for Potential Recession",
+        "summary": "We recently published a list of Top 10 Stocks to Watch as Investors Brace for Recession. In this article, we are going to take a look at where Netflix,...",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://uk.finance.yahoo.com/news/analyst-explains-why-netflix-nflx-205009437.html&ved=2ahUKEwi-8cabrPyMAxUHKhAIHfNVDvcQxfQBegQIBRAC&usg=AOvVaw34jZrwhlfsf5WeTyeB09vE"
+      },
+      {
+        "title": "Netflix Stock Faces Growth Challenges Despite Strong Earnings: Is It Still Overvalued?",
+        "summary": "The streaming medium may one day replace cinema and all that stands for it, but Netflix investors are seeing a drama of a different sort, one where high.",
+        "source": "",
+        "publication_date": "9 hours ago",
+        "url": "https://www.techi.com/netflix-stock-growth-challenges-earnings-valuation/&ved=2ahUKEwi-8cabrPyMAxUHKhAIHfNVDvcQxfQBegQIBBAC&usg=AOvVaw266j4IBG3Df4rEM2qbofY0"
+      },
+      {
+        "title": "Video: \"Cheat: Unfinished Business\" - Official Trailer #2 - What Is Cheating? - Netflix",
+        "summary": "8 ex-couples, torn apart by cheating, come together one last time to explore whether they can relight an old flame. With blurred lines on betrayal & new...",
+        "source": "",
+        "publication_date": "0 hours ago",
+        "url": "http://www.thefutoncritic.com/video/2025/04/28/video-cheat-unfinished-business-official-trailer-number-2-what-is-cheating-netflix-933510/20250428netflix03/&ved=2ahUKEwi-8cabrPyMAxUHKhAIHfNVDvcQxfQBegQICRAC&usg=AOvVaw2rH94KopS4kpa6So3hJMNZ"
+      }
+    ]
+  },
+  "NVDA": {
+    "market_data": {
+      "symbol": "NVDA",
+      "price": 108.73,
+      "market_cap": 2653012099072,
+      "timestamp": "2025-04-29T09:40:05.734435"
+    },
+    "news": [
+      {
+        "title": "Top Trending Coins Today - NVIDIA (NASDAQ:NVDA), Plug Power (NASDAQ:PLUG)",
+        "summary": "Major U.S. indices ended the day mixed on Monday. The Dow Jones Industrial Average gained 0.3% to 40227.59.",
+        "source": "",
+        "publication_date": "9 minutes ago",
+        "url": "https://www.benzinga.com/25/04/45057820/plug-pony-wolf-nvda-tsla-5-trending-coins-today&ved=2ahUKEwjT_vOgrPyMAxXAHBAIHU-iHv4QxfQBegQIARAC&usg=AOvVaw3UqCaeyf66tsUxbAIJPi0V"
+      },
+      {
+        "title": "US Licensing Requirements on Nvidia H20 and AMD MI308 Chips Threaten $6.3B Revenue, Impacting AI Hardware Trade with China",
+        "summary": "According to DeepLearning.AI, the US government has introduced new licensing requirements for Nvidia H20 and AMD MI308 chip shipments to China,...",
+        "source": "",
+        "publication_date": "1 hour ago",
+        "url": "https://blockchain.news/flashnews/us-licensing-requirements-on-nvidia-h20-and-amd-mi308-chips-threaten-6-3b-revenue-impacting-ai-hardware-trade-with-china&ved=2ahUKEwjT_vOgrPyMAxXAHBAIHU-iHv4QxfQBegQIChAC&usg=AOvVaw3CUKD59YQgXurQjuf5jN87"
+      },
+      {
+        "title": "Watch These Nvidia Price Levels as Stock Slips on News of Chinese Rival's AI Chip",
+        "summary": "Nvidia shares fell on Monday to snap a four-day winning streak following news that China's Huawei Technologies is developing a rival AI chip.",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.investopedia.com/watch-these-nvidia-price-levels-as-stock-slips-on-news-of-chinese-rival-ai-chip-11723873&ved=2ahUKEwjT_vOgrPyMAxXAHBAIHU-iHv4QxfQBegQIBxAC&usg=AOvVaw1lHssfbbmlLqqRsRwokL90"
+      },
+      {
+        "title": "Dow Jones Futures: Nvidia, Tesla Test Key Levels; Apple, Amazon Lead Big Earnings Reports",
+        "summary": "Dow Jones futures, along with S&P 500 futures and Nasdaq 100 futures, traded higher ahead of Tuesday's open following Monday's mixed stock market action.",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-nvidia-nvda-tesla-apple-amazon-earnings/&ved=2ahUKEwjT_vOgrPyMAxXAHBAIHU-iHv4QxfQBegQICBAC&usg=AOvVaw2pHLfzKwM5tZf1zt7Z0x3k"
+      },
+      {
+        "title": "Trump to tout US investments from Nvidia, J&J, Hyundai, Toyota By Reuters",
+        "summary": "By David Shepardson. WASHINGTON (Reuters) -CEOs and senior executives from Nvidia (NASDAQ:NVDA), Johnson & Johnson (NYSE:JNJ), Hyundai Motor (OTC:HYMTF),...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.investing.com/news/stock-market-news/trump-to-tout-us-investments-from-nvidia-jj-hyundai-toyota-4008580&ved=2ahUKEwjT_vOgrPyMAxXAHBAIHU-iHv4QxfQBegQIAhAC&usg=AOvVaw2mxneZqvkHO4vzmPCl1zsb"
+      }
+    ]
+  },
+  "BABA": {
+    "market_data": {
+      "symbol": "BABA",
+      "price": 118.37,
+      "market_cap": 282507771904,
+      "timestamp": "2025-04-29T09:40:08.384351"
+    },
+    "news": [
+      {
+        "title": "Ant Group Buys 50.55% Stake in Bright Smart for HK$2.8 Billion; Bright Smart Shares Surge 14%",
+        "summary": "Alibaba Group Holding Ltd is an investment holding company mainly engaged in the provision of technology infrastructure and marketing platforms.",
+        "source": "",
+        "publication_date": "3 minutes ago",
+        "url": "https://www.marketscreener.com/quote/stock/ALIBABA-GROUP-HOLDING-LIM-17916677/news/Ant-Group-Buys-50-55-Stake-in-Bright-Smart-for-HK-2-8-Billion-Bright-Smart-Shares-Surge-14-49744940/&ved=2ahUKEwjDgZairPyMAxUJIxAIHXOdBBYQxfQBegQIBhAC&usg=AOvVaw0S0EWtyVFKSAh7IxlUUg1h"
+      },
+      {
+        "title": "Alibaba unveils advanced Qwen 3 AI as Chinese tech rivalry intensifies",
+        "summary": "Alibaba has launched Qwen 3, an upgraded AI model with hybrid reasoning abilities, amid rising competition in China's AI sector. The release follows moves...",
+        "source": "",
+        "publication_date": "9 minutes ago",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/alibaba-unveils-advanced-qwen-3-ai-as-chinese-tech-rivalry-intensifies/articleshow/120714734.cms%3FUTM_Source%3DGoogle_Newsstand%26UTM_Campaign%3DRSS_Feed%26UTM_Medium%3DReferral&ved=2ahUKEwjDgZairPyMAxUJIxAIHXOdBBYQxfQBegQIChAC&usg=AOvVaw1wEG7a63zxKrwYtYlrbmpo"
+      },
+      {
+        "title": "Alibaba Shares Spike In Hong Kong As Tech Giant Takes Aim At DeepSeek's Disruption And Baidu's Ernie Turbo Models With Qwen 3 Launch",
+        "summary": "Alibaba launched its most advanced AI model, Qwen 3, aiming to compete with DeepSeek's disruptive technology and Baidu's Ernie Turbo models amid rising...",
+        "source": "",
+        "publication_date": "8 minutes ago",
+        "url": "https://www.benzinga.com/25/04/45057716/alibabas-qwen-3-launch-takes-aim-at-deepseeks-disruption-and-baidus-ernie-turbo-models&ved=2ahUKEwjDgZairPyMAxUJIxAIHXOdBBYQxfQBegQIARAC&usg=AOvVaw0ON41u7RjD5IjoPZHaXlbf"
+      },
+      {
+        "title": "Alibaba Launches Qwen3 AI Model Series To Take On Global Tech Giants",
+        "summary": "In a bold statement of China's growing influence in the worldwide AI race, Alibaba has unveiled Qwen3, a new class of state-of-the-art artificial...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://gondwanauniversity.org/alibaba-launches-qwen3-ai-model-series-to-take-on-global-tech-giants/&ved=2ahUKEwjDgZairPyMAxUJIxAIHXOdBBYQxfQBegQICRAC&usg=AOvVaw1hOoJ9WtT_3XiYS-_SVkBB"
+      },
+      {
+        "title": "Alibaba unveils advanced Qwen 3 AI as Chinese tech rivalry intensifies",
+        "summary": "Chinese tech giant Alibaba Group launched Qwen 3 on Tuesday, an upgraded version of its flagship artificial intelligence model that introduces new hybrid...",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.reuters.com/business/media-telecom/alibaba-unveils-advanced-qwen-3-ai-chinese-tech-rivalry-intensifies-2025-04-29/&ved=2ahUKEwjDgZairPyMAxUJIxAIHXOdBBYQxfQBegQIAhAC&usg=AOvVaw1f5O8JloTUQqJm6-UYZJ6C"
+      }
+    ]
+  },
+  "INTC": {
+    "market_data": {
+      "symbol": "INTC",
+      "price": 20.51,
+      "market_cap": 95859023872,
+      "timestamp": "2025-04-29T09:40:11.145054"
+    },
+    "news": [
+      {
+        "title": "Intel appoints new general manager to lead Taiwan business",
+        "summary": "Intel Corporation has appointed Tasha Chuang as its general manager for Taiwan, effective May 1, 2025. This appointment aims to strengthen Intel's...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.techinasia.com/news/intel-appoints-new-general-manager-to-lead-taiwan-business&ved=2ahUKEwjJ7rGkrPyMAxWsQVUIHUH4MUoQxfQBegQIBRAC&usg=AOvVaw3SA-rGN2imPBFiWr_JOLjn"
+      },
+      {
+        "title": "Cadence sees fresh opportunity as Intel warms up",
+        "summary": "Cadence's first-quarter results highlight its resilience and strategic expansion into new growth areas. Strong recurring revenue and stable margins position...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.digitimes.com/news/a20250429VL208/cadence-ip-expansion-intel-design.html&ved=2ahUKEwjJ7rGkrPyMAxWsQVUIHUH4MUoQxfQBegQIChAC&usg=AOvVaw2ZbNaHMYJm9bcBykUg2bCi"
+      },
+      {
+        "title": "After TSMC-US Chip Expansion, How Will Intel (INTC) Respond",
+        "summary": "Analysts have signaled that TSMC's steps into the US are endangering US AI stocks, and one of the worst affected may be Intel (INTC).",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://watcher.guru/news/after-tsmc-us-chip-expansion-how-will-intel-intc-respond&ved=2ahUKEwjJ7rGkrPyMAxWsQVUIHUH4MUoQxfQBegQIAxAC&usg=AOvVaw3mfxSq2Jv9wlRcxSSGMPBu"
+      },
+      {
+        "title": "Born in the USA: How IBM, Intel, and Big Tech Are Reshaping America",
+        "summary": "Hello, Reader. When Bruce Springsteen sang \u201cI was born in the U.S.A.\u201d in the catchy chorus of his 1984 hit song, he probably didn't think that the sentiment...",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://investorplace.com/smartmoney/2025/04/usa-how-ibm-intel-big-tech-reshaping-america/&ved=2ahUKEwjJ7rGkrPyMAxWsQVUIHUH4MUoQxfQBegQIAhAC&usg=AOvVaw1O9x96FUom8VkxDlt42rwK"
+      },
+      {
+        "title": "Intel Corp. stock outperforms competitors on strong trading day",
+        "summary": "Shares of Intel Corp. INTC. +0.91%. rose 2.29% to $20.51 Monday, on what proved to be an all-around positive trading session for the stock market,...",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://www.marketwatch.com/data-news/intel-corp-stock-outperforms-competitors-on-strong-trading-day-ac7d994a-4403bbb166f9&ved=2ahUKEwjJ7rGkrPyMAxWsQVUIHUH4MUoQxfQBegQIBxAC&usg=AOvVaw3Eg7UxbQkFLf3P7todZw4m"
+      }
+    ]
+  },
+  "AMD": {
+    "market_data": {
+      "symbol": "AMD",
+      "price": 96.39,
+      "market_cap": 156598091776,
+      "timestamp": "2025-04-29T09:40:58.429645"
+    },
+    "news": [
+      {
+        "title": "US Licensing Requirements on Nvidia H20 and AMD MI308 Chips Threaten $6.3B Revenue, Impacting AI Hardware Trade with China",
+        "summary": "According to DeepLearning.AI, the US government has introduced new licensing requirements for Nvidia H20 and AMD MI308 chip shipments to China,...",
+        "source": "",
+        "publication_date": "1 hour ago",
+        "url": "https://blockchain.news/flashnews/us-licensing-requirements-on-nvidia-h20-and-amd-mi308-chips-threaten-6-3b-revenue-impacting-ai-hardware-trade-with-china&ved=2ahUKEwjyg4S6rPyMAxVjJBAIHYSzBloQxfQBegQIBBAC&usg=AOvVaw3EoYRRHLcNQCjGiXRC06Zy"
+      },
+      {
+        "title": "Advanced Micro Devices (AMD) Stock Sinks As Market Gains: Here's Why",
+        "summary": "Advanced Micro Devices (AMD) reachead $96.39 at the closing of the latest trading day, reflecting a -0.26% change compared to its last close.",
+        "source": "",
+        "publication_date": "6 hours ago",
+        "url": "https://finance.yahoo.com/news/advanced-micro-devices-amd-stock-214515975.html&ved=2ahUKEwjyg4S6rPyMAxVjJBAIHYSzBloQxfQBegQIChAC&usg=AOvVaw0sfPS55OuCYkMjYvMOmS7f"
+      },
+      {
+        "title": "What's Going On With Advanced Micro Devices Stock Monday?",
+        "summary": "Advanced Micro Devices, Inc. AMD+2.02%. shares traded lower Monday. AMD, along with the semiconductor industry, may have reacted to reports suggesting...",
+        "source": "",
+        "publication_date": "8 hours ago",
+        "url": "https://www.benzinga.com/trading-ideas/movers/25/04/45052912/whats-going-on-with-advanced-micro-devices-stock-monday&ved=2ahUKEwjyg4S6rPyMAxVjJBAIHYSzBloQxfQBegQIAhAC&usg=AOvVaw0GN0N4xuZEEvYGW35ZNcwr"
+      },
+      {
+        "title": "AMD\u2019s Ascent: Riding High on Semiconductor Momentum",
+        "summary": "Advanced Micro Devices Inc. (NASDAQ: AMD), a prominent player in the semiconductor industry, enjoyed a robust trading session on Thursday, April 25th, as.",
+        "source": "",
+        "publication_date": "0 hours ago",
+        "url": "https://www.apnakal.com/market/amds-ascent-riding-high-on-semiconductor-momentum/&ved=2ahUKEwjyg4S6rPyMAxVjJBAIHYSzBloQxfQBegQICRAC&usg=AOvVaw21HsG5X_yWng2HiwUhnKx7"
+      },
+      {
+        "title": "Intel Loosing Battle Against NVIDIA and AMD : Plans to Layoff 20% of Workforce Amid $16.99 Billion Losses",
+        "summary": "The second teaser for Grand Theft Auto VI (GTA 6) is much awaited in the gaming scene. Although Rockstar Games has not formally revealed the release date,...",
+        "source": "",
+        "publication_date": "0 hours ago",
+        "url": "https://thephilox.com/intel-loosing-battle-against-nvidia-and-amd-plans-to-layoff-20-of-workforce-amid-16-99-billion-losses/&ved=2ahUKEwjyg4S6rPyMAxVjJBAIHYSzBloQxfQBegQIBhAC&usg=AOvVaw3C-LxAdT03Tlkbdq-ON_kt"
+      }
+    ]
+  },
+  "PYPL": {
+    "market_data": {
+      "symbol": "PYPL",
+      "price": 64.93,
+      "market_cap": 63462256640,
+      "timestamp": "2025-04-29T09:41:11.299744"
+    },
+    "news": [
+      {
+        "title": "PayPal Holdings, Inc. (PYPL): Among the Best Fintech Stocks to Buy in 2025",
+        "summary": "We recently compiled a list of the 12 Best Fintech Stocks to Buy in 2025. In this article, we are going to take a look at where PayPal Holdings, Inc.",
+        "source": "",
+        "publication_date": "1 hour ago",
+        "url": "https://www.insidermonkey.com/blog/paypal-holdings-inc-pypl-among-the-best-fintech-stocks-to-buy-in-2025-1519146/&ved=2ahUKEwiwiZfArPyMAxWGHhAIHU5iA58QxfQBegQIARAC&usg=AOvVaw16TjiMljp4UcLyLJafb7QW"
+      },
+      {
+        "title": "Here\u2019s what Wall St. experts are saying about PayPal ahead of earnings",
+        "summary": "PayPal (PYPL) is scheduled to report results for its first fiscal quarter before the market opens on April 29, with a conference call scheduled for 8:00 am...",
+        "source": "",
+        "publication_date": "9 hours ago",
+        "url": "https://www.tipranks.com/news/the-fly/heres-what-wall-st-experts-are-saying-about-paypal-ahead-of-earnings-9&ved=2ahUKEwiwiZfArPyMAxWGHhAIHU5iA58QxfQBegQIChAC&usg=AOvVaw0ZMJHei_h-o5MMfYdIxP2j"
+      },
+      {
+        "title": "The Future of PayPal Holdings Inc: Analyzing PYPL",
+        "summary": "In terms of market performance, PayPal Holdings Inc had a fairly even. The highest value for the stock in the past year was $93.66 on 12/09/24,...",
+        "source": "",
+        "publication_date": "9 hours ago",
+        "url": "https://investchronicle.com/2025/04/28/the-future-of-paypal-holdings-inc-analyzing-pypl/&ved=2ahUKEwiwiZfArPyMAxWGHhAIHU5iA58QxfQBegQIBBAC&usg=AOvVaw2vtcRdg4DLUyk8mqIbEBHH"
+      },
+      {
+        "title": "Should Investors Buy PayPal Stock Before April 29?",
+        "summary": "PayPal (NASDAQ: PYPL) is scheduled to report quarterly financial results that could affect shareholders.",
+        "source": "",
+        "publication_date": "0 hours ago",
+        "url": "https://www.mitrade.com/au/insights/news/live-news/article-8-786441-20250429&ved=2ahUKEwiwiZfArPyMAxWGHhAIHU5iA58QxfQBegQICRAC&usg=AOvVaw3VfGII0x3NF8i70U-TiOj4"
+      },
+      {
+        "title": "PayPal Q1 2025 Earnings Preview",
+        "summary": "Wall Street Expectations: Consensus EPS Estimate: $1.16 (a decline of 17.1% year-over-year). Consensus Revenue Estimate: $7.84B (an increase of 1.8%...",
+        "source": "",
+        "publication_date": "1 hours ago",
+        "url": "https://www.msn.com/en-us/money/topstocks/paypal-q1-2025-earnings-preview/ar-AA1DMkzQ&ved=2ahUKEwiwiZfArPyMAxWGHhAIHU5iA58QxfQBegQIBxAC&usg=AOvVaw23dMIuuoEYOMOBtWj_nfJu"
+      }
+    ]
+  },
+  "CRM": {
+    "market_data": {
+      "symbol": "CRM",
+      "price": 265.64,
+      "market_cap": 255280054272,
+      "timestamp": "2025-04-29T09:41:33.903897"
+    },
+    "news": [
+      {
+        "title": "Analyst Thinks Salesforce (CRM) Agentic AI Monetization Still Two Years Away",
+        "summary": "We recently published a list of 10 AI Stocks Investors Are Monitoring After Tariff Shock. In this article, we are going to take a look at where Salesforce...",
+        "source": "",
+        "publication_date": "9 hours ago",
+        "url": "https://www.msn.com/en-us/money/savingandinvesting/analyst-thinks-salesforce-crm-agentic-ai-monetization-still-two-years-away/ar-AA1DMRCs%3Focid%3Dfinance-verthp-feeds&ved=2ahUKEwiU8_jKrPyMAxV6UVUIHVCcCwYQxfQBegQIBRAC&usg=AOvVaw0l6__N8RGf51DYOimEsGDY"
+      },
+      {
+        "title": "Salesforce (NYSE:CRM) Sees 13% Stock Surge Over Past Week",
+        "summary": "Salesforce (NYSE:CRM) experienced a 13% increase in its stock price over the past week. While there are no headline-defining events for Salesforce within...",
+        "source": "",
+        "publication_date": "0 hours ago",
+        "url": "https://simplywall.st/stocks/us/software/nyse-crm/salesforce/news/salesforce-nysecrm-sees-13-stock-surge-over-past-week&ved=2ahUKEwiU8_jKrPyMAxV6UVUIHVCcCwYQxfQBegQIChAC&usg=AOvVaw2Hh_HPY-wiNh1twc5xiBR3"
+      },
+      {
+        "title": "Salesforce Hopes to Shift Half of Its 9,000 Customer Support Agents Into New Roles",
+        "summary": "Marc Benioff, CEO of Salesforce, has confirmed that his company is considering how to reutilize its contact center team. The news comes after the CRM leader...",
+        "source": "",
+        "publication_date": "0 hours ago",
+        "url": "https://www.cxtoday.com/crm/salesforce-hopes-to-shift-half-of-its-9000-customer-support-agents-into-new-roles/&ved=2ahUKEwiU8_jKrPyMAxV6UVUIHVCcCwYQxfQBegQICRAC&usg=AOvVaw0X8IPa3GXsDieMdhoJOqp-"
+      },
+      {
+        "title": "Salesforce Inc. (NYSE: CRM) Price Prediction and Forecast 2025-2030 (April 2025)",
+        "summary": "Salesforce has defined the SaaS model with its CRM suite of digital tools, applicable to a multitude of businesses.",
+        "source": "",
+        "publication_date": "1 hours ago",
+        "url": "https://247wallst.com/forecasts/2025/04/28/salesforce-inc-crm-price-prediction-and-forecast-2025-2030/&ved=2ahUKEwiU8_jKrPyMAxV6UVUIHVCcCwYQxfQBegQIBxAC&usg=AOvVaw3unvoGHQSCkgyhUtBGvjuS"
+      },
+      {
+        "title": "The 67% return delivered to Salesforce's (NYSE:CRM) shareholders actually lagged YoY earnings growth",
+        "summary": "It hasn't been the best quarter for Salesforce, Inc. ( NYSE:CRM ) shareholders, since the share price has fallen 26% in...",
+        "source": "",
+        "publication_date": "7 hours ago",
+        "url": "https://finance.yahoo.com/news/67-return-delivered-salesforces-nyse-110028449.html&ved=2ahUKEwiU8_jKrPyMAxV6UVUIHVCcCwYQxfQBegQIARAC&usg=AOvVaw1VL9YWSXNTnfaQXVM6m3i-"
+      }
+    ]
+  },
+  "CSCO": {
+    "market_data": {
+      "symbol": "CSCO",
+      "price": 56.84,
+      "market_cap": 226126004224,
+      "timestamp": "2025-04-29T09:41:36.678539"
+    },
+    "news": [
+      {
+        "title": "Cisco, ServiceNow Partner to Enhance AI Security and Risk Management",
+        "summary": "Cisco, the worldwide leader in networking and security and ServiceNow, the AI platform for business transformation, today announced a deepened partnership...",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.thefastmode.com/technology-solutions/41344-cisco-servicenow-partner-to-enhance-ai-security-and-risk-management&ved=2ahUKEwiZy6HMrPyMAxUrLRAIHXQwLm0QxfQBegQIAhAC&usg=AOvVaw0JcyX_XbBMrtMnz45mZVKB"
+      },
+      {
+        "title": "How Do Investors Really Feel About Cisco Systems?",
+        "summary": "Cisco Systems's. CSCO+0.85%. short percent of float has fallen 3.9% since its last report. The company recently reported that it has 58.95 million shares...",
+        "source": "",
+        "publication_date": "1 hours ago",
+        "url": "https://www.benzinga.com/insights/short-sellers/25/04/45046596/how-do-investors-really-feel-about-cisco-systems&ved=2ahUKEwiZy6HMrPyMAxUrLRAIHXQwLm0QxfQBegQIChAC&usg=AOvVaw0vUztkhxhe2SkubLVctgUc"
+      },
+      {
+        "title": "(CSCO) Strategic Investment Report (CSCO:CA)",
+        "summary": "Strategic Investment Report for Cisco CDR (CAD Hedged) (CSCO) Highlighting Buy and Sell Opportunities.",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://news.stocktradersdaily.com/canada/csco-strategic-investment-report_20250428_4a6270&ved=2ahUKEwiZy6HMrPyMAxUrLRAIHXQwLm0QxfQBegQIBhAC&usg=AOvVaw0iOZwsUIDxHzOPI93AXRms"
+      },
+      {
+        "title": "Cisco Systems, Inc: Buy, Hold, or Sell? Analysts Weigh In Amid Market Challenges",
+        "summary": "Cisco Systems, Inc's stock has seen a smooth market performance. The company's stock achieved a 1-year high of $66.50 on 02/13/25, and the lowest price...",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://investchronicle.com/2025/04/28/cisco-systems-inc-buy-hold-or-sell-analysts-weigh-in-amid-market-challenges/&ved=2ahUKEwiZy6HMrPyMAxUrLRAIHXQwLm0QxfQBegQICBAC&usg=AOvVaw3k-zoOvxA8Zm6ql3zYDuju"
+      },
+      {
+        "title": "Cisco advances AI security with new tools and partnerships By Investing.com",
+        "summary": "SAN FRANCISCO - Cisco Systems, Inc. (NASDAQ: CSCO), a prominent player in the Communications Equipment industry with a market capitalization of $225.61...",
+        "source": "",
+        "publication_date": "6 hours ago",
+        "url": "https://in.investing.com/news/company-news/cisco-advances-ai-security-with-new-tools-and-partnerships-93CH-4794479&ved=2ahUKEwiZy6HMrPyMAxUrLRAIHXQwLm0QxfQBegQIBBAC&usg=AOvVaw03VofQzysRZVigyJdZtaju"
+      }
+    ]
+  },
+  "ORCL": {
+    "market_data": {
+      "symbol": "ORCL",
+      "price": 140.14,
+      "market_cap": 392984788992,
+      "timestamp": "2025-04-29T09:41:46.684912"
+    },
+    "news": [
+      {
+        "title": "Term Finance Reportedly Recovers $1M After Oracle Error Triggers $1.6M Loss In DeFi Market",
+        "summary": "Term Finance, an Ethereum-based platform offering fixed-rate lending, reportedly recovered $1 million of the $1.6 million lost.",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.crowdfundinsider.com/2025/04/238967-term-finance-reportedly-recovers-1m-after-oracle-error-triggers-1-6m-loss-in-defi-market/&ved=2ahUKEwiQ8oXRrPyMAxUdGBAIHdNkAGEQxfQBegQICBAC&usg=AOvVaw2EPR33C9IL6ITtyJ3gtIOw"
+      },
+      {
+        "title": "Oracle engineers caused days-long software outage at U.S. hospitals",
+        "summary": "Oracle engineers triggered a five-day outage at several Community Health Systems hospitals, causing the facilities to temporarily return to paper-based...",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://www.cnbc.com/2025/04/28/oracle-engineers-caused-days-long-software-outage-at-us-hospitals.html&ved=2ahUKEwiQ8oXRrPyMAxUdGBAIHdNkAGEQxfQBegQIChAC&usg=AOvVaw0ih1VHHge5FissET5TxehD"
+      },
+      {
+        "title": "Amazon (Nasdaq: AMZN) and TikTok Is Brilliant, Oracle (Nasdaq: ORCL) Not So Much",
+        "summary": "24/7 Wall St. : Watch the Video Transcript: [00:00:04] Doug McIntyre: So the president has pushed back once again, the timeframe for when TikTok is sold.",
+        "source": "",
+        "publication_date": "9 hours ago",
+        "url": "https://247wallst.com/investing/2025/04/28/amazon-nasdaq-amzn-and-tiktok-is-brilliant-oracle-nasdaq-orcl-not-so-much/&ved=2ahUKEwiQ8oXRrPyMAxUdGBAIHdNkAGEQxfQBegQIAxAC&usg=AOvVaw1-GQ7_gJwN33VGR9i6dMQr"
+      },
+      {
+        "title": "Taking on analysts\u2019 expectations and winning: Oracle Corp (ORCL)",
+        "summary": "With 5.47 million shares changed hands, the volume of the stock remained lighter than its average volume of 11.48 million shares.",
+        "source": "",
+        "publication_date": "0 hours ago",
+        "url": "https://www.setenews.com/2025/04/28/taking-on-analysts-expectations-and-winning-oracle-corp-orcl/&ved=2ahUKEwiQ8oXRrPyMAxUdGBAIHdNkAGEQxfQBegQIBBAC&usg=AOvVaw0Z4aIsqSFnGrzAZwfRMDSI"
+      },
+      {
+        "title": "Term Finance Recovers $1 Million After Oracle Error Causes $1.6 Million ETH Loss",
+        "summary": "Term Finance recovered over $1 million from the $1.6 million loss caused by an oracle misconfiguration.",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.cryptoninjas.net/news/term-finance-recovers-1-million-after-oracle-error-causes-1-6-million-eth-loss/&ved=2ahUKEwiQ8oXRrPyMAxUdGBAIHdNkAGEQxfQBegQICRAC&usg=AOvVaw2dIc8pZC_RxYHB8X4wLGaE"
+      }
+    ]
+  },
+  "IBM": {
+    "market_data": {
+      "symbol": "IBM",
+      "price": 236.16,
+      "market_cap": 219486404608,
+      "timestamp": "2025-04-29T09:41:49.479583"
+    },
+    "news": [
+      {
+        "title": "IBM Commits $150 Billion to U.S. Tech Expansion, Including $30 Billion for Quantum Computer Manufacturing",
+        "summary": "International Business Machines Corp. announced Monday it will invest $150 billion in the United States over the next five years, including more than $30...",
+        "source": "",
+        "publication_date": "1 hour ago",
+        "url": "https://www.btimesonline.com/articles/173953/20250428/ibm-commits-150-billion-to-u-s-tech-expansion-including-30-billion-for-quantum-computer-manufacturing.htm&ved=2ahUKEwiV8q_SrPyMAxVXFhAIHYMlN4AQxfQBegQICBAC&usg=AOvVaw33hCMnlzK_BO23D-3nuKqN"
+      },
+      {
+        "title": "IBM\u2019s $150 Billion US Investment to Boost Quantum Innovation and National Security",
+        "summary": "IBM announced a $150 billion investment plan to strengthen American manufacturing of mainframe and quantum computers.",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://www.securityweek.com/ibms-150-billion-us-investment-to-boost-quantum-innovation-and-national-security/&ved=2ahUKEwiV8q_SrPyMAxVXFhAIHYMlN4AQxfQBegQIChAC&usg=AOvVaw0ETDd6vBXGN4Gif-hR1d7h"
+      },
+      {
+        "title": "IBM Commits $150B to U.S. Investment\uff5cDaily News Digest\uff5c2025-04-29\uff5cweb only",
+        "summary": "April 29, 2025 -- Today's top stories: IBM Commits $150B to U.S. Investment, Spotify Spends $100M to Compete in Creator Economy, and Markets Falter Under...",
+        "source": "",
+        "publication_date": "2 hours ago",
+        "url": "https://english.cw.com.tw/article/article.action%3Fid%3D4089&ved=2ahUKEwiV8q_SrPyMAxVXFhAIHYMlN4AQxfQBegQICRAC&usg=AOvVaw3UFW3H7T1VvLf2wLNtxB_g"
+      },
+      {
+        "title": "IBM Announces $150B U.S. Investment to Drive Technology Innovation and AI Growth",
+        "summary": "IBM announced plans to invest $150 billion in America over the next five years to fuel the economy and to accelerate its role as the global leader in...",
+        "source": "",
+        "publication_date": "3 hours ago",
+        "url": "https://www.thefastmode.com/investments-and-expansions/41341-ibm-announces-150b-u-s-investment-to-drive-technology-innovation-and-ai-growth&ved=2ahUKEwiV8q_SrPyMAxVXFhAIHYMlN4AQxfQBegQIBBAC&usg=AOvVaw223t_aSrSmuPyJlx_wdTrq"
+      },
+      {
+        "title": "IBM plans to invest US$150 billion domestically in latest tech sector pledge",
+        "summary": "IBM on April 28 joined a slew of technology companies to announce plans for new investments in the United States, as the Trump administration pressures...",
+        "source": "",
+        "publication_date": "5 hours ago",
+        "url": "https://www.straitstimes.com/business/ibm-plans-to-invest-us150-billion-domestically-in-latest-tech-sector-pledge&ved=2ahUKEwiV8q_SrPyMAxVXFhAIHYMlN4AQxfQBegQIBhAC&usg=AOvVaw2NC4hmiFvjdRxS7EucYX8V"
+      }
+    ]
+  }
+}
